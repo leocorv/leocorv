@@ -4,7 +4,7 @@ Je suis développeur full-stack. J’ai surtout travaillé en C#/.NET sur des ap
 
 Aujourd’hui, je monte [Nodus Systems](https://nodus-systems.com/) avec deux associés, autour de l’IA, de la vision et de l’orchestration d’agents.
 
-À côté, je développe pas mal de projets persos : des plugins Minecraft, des outils pour Twitch, des jeux et des expérimentations sur mes propres serveurs. J’aime comprendre comment les choses fonctionnent, quitte à essayer de les refaire moi-même.
+À côté, je développe pas mal de projets : des plugins Minecraft, des outils pour Twitch, des jeux et des expérimentations sur mes propres serveurs. J’aime comprendre comment les choses fonctionnent, quitte à essayer de les refaire moi-même.
 
 `C#` · `.NET` · `Java` · `Python` · `Vue.js` · `Docker`
 
