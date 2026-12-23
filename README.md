@@ -1,7 +1,7 @@
 <p>
   <picture>
-    <source media="(max-width: 960px)" srcset="./assets/leo-nerix-mobile.svg">
-    <img src="./assets/leo-nerix.svg" width="100%" alt="Léo Corvaisier-Palluy, développeur et streamer sous le nom de Nerix">
+    <source media="(max-width: 960px)" srcset="./assets/impact-mobile.webp">
+    <img src="./assets/impact.webp" width="100%" alt="Léo Corvaisier-Palluy, développeur et streamer sous le nom de Nerix">
   </picture>
 </p>
 
@@ -11,17 +11,11 @@ J’ai commencé à relier Twitch à Minecraft pour que le chat puisse me compli
 
 ## Projets
 
-<img align="left" src="./assets/broker.svg" width="48" alt="">
-
 **[TwitchBroker](https://github.com/leocorv/TwitchBroker)** &nbsp; `Python` `EventSub`<br>
 Un script qui envoie les récompenses Twitch à Minecraft.
 
-<img align="left" src="./assets/mob.svg" width="48" alt="">
-
 **[AutoMob](https://github.com/leocorv/AutoMob)** &nbsp; `Java` `Fabric`<br>
 Un prototype d’IA pour les squelettes de Minecraft.
-
-<img align="left" src="./assets/ev.svg" width="48" alt="">
 
 **[Smart EV](https://github.com/leocorv/projet-smart-ev-corvaisier-palluy_glerean)** &nbsp; `Vue.js` `Leaflet`<br>
 Une carte des bornes de recharge, développée en binôme.
