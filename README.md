@@ -12,7 +12,6 @@ Aujourd’hui, je monte [Nodus Systems](https://nodus-systems.com/) avec deux as
 
 - [AutoMob](https://github.com/leocorv/AutoMob) : expérimentations autour du comportement des mobs et de l’IA dans Minecraft.
 - [TwitchBroker](https://github.com/leocorv/TwitchBroker) : une passerelle Python entre les événements Twitch et Minecraft.
-- [SmartEV](https://github.com/leocorv/projet-smart-ev-corvaisier-palluy_glerean) : un projet en binôme autour des bornes de recharge et des itinéraires, en Vue.js.
 
 ---
 
