@@ -10,8 +10,24 @@ Aujourd’hui, je monte [Nodus Systems](https://nodus-systems.com/) avec deux as
 
 ### Quelques projets publics
 
-- [AutoMob](https://github.com/leocorv/AutoMob) : expérimentations autour du comportement des mobs et de l’IA dans Minecraft.
-- [TwitchBroker](https://github.com/leocorv/TwitchBroker) : une passerelle Python entre les événements Twitch et Minecraft.
+<table>
+  <tr>
+    <td width="64" valign="middle"><img src="./assets/project-automob.svg" width="48" height="48" alt=""></td>
+    <td valign="middle"><a href="https://github.com/leocorv/AutoMob"><strong>AutoMob</strong></a> &nbsp; <code>Java · Fabric</code><br>expérimentations autour du comportement des mobs et de l’IA dans Minecraft.</td>
+  </tr>
+  <tr>
+    <td width="64" valign="middle"><img src="./assets/project-twitchbroker.svg" width="48" height="48" alt=""></td>
+    <td valign="middle"><a href="https://github.com/leocorv/TwitchBroker"><strong>TwitchBroker</strong></a> &nbsp; <code>Python · EventSub</code><br>une passerelle Python entre les événements Twitch et Minecraft.</td>
+  </tr>
+  <tr>
+    <td width="64" valign="middle"><img src="./assets/project-cryptai.svg" width="48" height="48" alt=""></td>
+    <td valign="middle"><a href="https://github.com/leocorv/CryptAI"><strong>CryptAI</strong></a> &nbsp; <code>Python · PyTorch</code><br>expérimentations en Python/PyTorch : entraînement de modèles et simulation de stratégies.</td>
+  </tr>
+  <tr>
+    <td width="64" valign="middle"><img src="./assets/project-skineditor.svg" width="48" height="48" alt=""></td>
+    <td valign="middle"><a href="https://github.com/leocorv/SkinEditorMod"><strong>SkinEditorMod</strong></a> &nbsp; <code>Java · Fabric</code><br>prototype d’éditeur de skins Minecraft à la volée, avec des calques et une architecture client/serveur.</td>
+  </tr>
+</table>
 
 ---
 
